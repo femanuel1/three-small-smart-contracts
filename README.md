@@ -1,57 +1,68 @@
-# Sample Hardhat 3 Project (`mocha` and `ethers`)
-
-This project showcases a Hardhat 3 project using `mocha` for tests and the `ethers` library for Ethereum interactions.
-
-To learn more about Hardhat 3, please visit the [Getting Started guide](https://hardhat.org/docs/getting-started#getting-started-with-hardhat-3). To share your feedback, join our [Hardhat 3](https://hardhat.org/hardhat3-telegram-group) Telegram group or [open an issue](https://github.com/NomicFoundation/hardhat/issues/new) in our GitHub issue tracker.
+# Blockchain Technology - Three Smart Contracts
 
 ## Project Overview
 
-This example project includes:
+This project was developed as part of my learning of Blockchain Technology to gain practical experience in setting up an Ethereum smart contract development environment using Hardhat.
 
-- A simple Hardhat configuration file.
-- Foundry-compatible Solidity unit tests.
-- TypeScript integration tests using `mocha` and ethers.js
-- Examples demonstrating how to connect to different types of networks, including locally simulating OP mainnet.
+The project demonstrates smart contract compilation, automated testing, secure configuration management and source code management using GitHub.
 
-## Usage
+## Technologies Used
 
-### Running Tests
+- Solidity
+- Hardhat 3
+- TypeScript
+- Mocha
+- Ethers.js
+- Visual Studio Code
+- Git and GitHub
 
-To run all the tests in the project, execute the following command:
+## Activities Completed
 
-```shell
+- Initialised and configured a Hardhat project.
+- Successfully compiled two Solidity files.
+- Executed Solidity and Mocha automated tests.
+- Configured `.gitignore` to prevent sensitive environment files from being uploaded to GitHub.
+- Funded a Sepolia test wallet with 0.0500 Sepolia ETH.
+- Published the project source code to GitHub.
+
+## Running the Project
+
+Install the required dependencies:
+
+```bash
+npm install
+```
+
+Compile the smart contracts:
+
+```bash
+npx hardhat compile
+```
+
+Run the automated tests:
+
+```bash
 npx hardhat test
 ```
 
-You can also selectively run the Solidity or `mocha` tests:
+## Test Results
 
-```shell
-npx hardhat test solidity
-npx hardhat test mocha
-```
+| Test category | Passed | Failed |
+|---|---:|---:|
+| Solidity tests | 3 | 0 |
+| Mocha tests | 2 | 0 |
+| **Total** | **5** | **0** |
 
-### Make a deployment to Sepolia
+All five tests passed successfully, confirming that the development environment was correctly configured and that the Counter smart contract behaved as expected in the tested scenarios.
 
-This project includes an example Ignition module to deploy the contract. You can deploy this module to a locally simulated chain or to Sepolia.
+## Security Practices
 
-To run the deployment to a local chain:
+The `.gitignore` file excludes environment files, dependencies and compilation outputs from version control. Private keys and other sensitive credentials must not be committed to the repository.
 
-```shell
-npx hardhat ignition deploy ignition/modules/Counter.ts
-```
+## Learning Outcomes
 
-To run the deployment to Sepolia, you need an account with funds to send the transaction. The provided Hardhat configuration includes a Configuration Variable called `SEPOLIA_PRIVATE_KEY`, which you can use to set the private key of the account you want to use.
+Through this practical exercise, I gained experience in configuring a blockchain development environment, compiling smart contracts, running automated tests, protecting sensitive information and publishing source code to GitHub.
 
-You can set the `SEPOLIA_PRIVATE_KEY` variable using the `hardhat-keystore` plugin or by setting it as an environment variable.
+## Author
 
-To set the `SEPOLIA_PRIVATE_KEY` config variable using `hardhat-keystore`:
-
-```shell
-npx hardhat keystore set SEPOLIA_PRIVATE_KEY
-```
-
-After setting the variable, you can run the deployment with the Sepolia network:
-
-```shell
-npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
-```
+**MFITUMUKIZA Emmanuel**
